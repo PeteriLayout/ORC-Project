@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  ocr-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ocr_dashboard_ui
+    ports:
+      - "3001:3000" # Maps port 3001 on the host to 3000 in the container to avoid conflicts
+    volumes:
+      - .:/app # Maps your local directory to the container for hot reloading
+      - /app/node_modules # Prevents local node_modules from overwriting the container's
+      - /app/.next # Prevents local .next cache from conflicting
+    environment:
+      - NODE_ENV=development

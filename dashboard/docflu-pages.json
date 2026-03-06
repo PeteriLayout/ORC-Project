@@ -1,0 +1,26 @@
+{
+    "functional-decomposition": {
+        "file": "docs/system-requirements/functional_decomposition.md",
+        "pageId": "225312869"
+    },
+    "order-management": {
+        "file": "docs/system-requirements/02-quan-ly-don-hang.md",
+        "pageId": "224788659"
+    },
+    "wallet-payment": {
+        "file": "docs/system-requirements/03-vi-va-thanh-toan.md",
+        "pageId": "226066441"
+    },
+    "transaction-history": {
+        "file": "docs/system-requirements/04-lich-su-giao-dich-doi-soat.md",
+        "pageId": "227049561"
+    },
+    "cs-operation": {
+        "file": "docs/system-requirements/05-van-hanh-cs-quan-tri.md",
+        "pageId": "226984031"
+    },
+    "api-integration": {
+        "file": "docs/reference/tai-lieu-tich-hop-api.md",
+        "pageId": "173473810"
+    }
+}
