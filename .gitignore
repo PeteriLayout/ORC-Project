@@ -14,3 +14,11 @@ dist/
 
 # Docker
 *.docker/
+
+# Sensitive files
+Acount.md
+upload_to_confluence.py
+test_mermaid.py
+test_macros.py
+working_storage.xml
+soul.md
